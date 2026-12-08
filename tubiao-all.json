@@ -1,0 +1,545 @@
+{
+  "name": "彩色策略与地区图标",
+  "icons": [
+    {
+      "name": "总模式",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-area.png"
+    },
+    {
+      "name": "专线优先",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-iepl.png"
+    },
+    {
+      "name": "专线优选",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-rocket.png"
+    },
+    {
+      "name": "普通备用",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-back.png"
+    },
+    {
+      "name": "自动模式",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-auto.png"
+    },
+    {
+      "name": "手动模式",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-static.png"
+    },
+    {
+      "name": "香港",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-hk.png"
+    },
+    {
+      "name": "新加坡",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-sg.png"
+    },
+    {
+      "name": "日本",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-jp.png"
+    },
+    {
+      "name": "美国",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-us.png"
+    },
+    {
+      "name": "台湾",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-tw.png"
+    },
+    {
+      "name": "韩国",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-kr.png"
+    },
+    {
+      "name": "马来西亚",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-my.png"
+    },
+    {
+      "name": "印度",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-in.png"
+    },
+    {
+      "name": "土耳其",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-tr.png"
+    },
+    {
+      "name": "GLOBAL",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-global.png"
+    },
+    {
+      "name": "节点选择",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-proxy.png"
+    },
+    {
+      "name": "自动选择",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-auto.png"
+    },
+    {
+      "name": "Apple",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-apple-2.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-google.png"
+    },
+    {
+      "name": "Microsoft",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-microsoft.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-telegram.png"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-twitter.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-youtube.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-netflix.png"
+    },
+    {
+      "name": "Disney+",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-disney-plus.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-tiktok.png"
+    },
+    {
+      "name": "Line",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-line.png"
+    },
+    {
+      "name": "ChatGPT",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-chatgpt.png"
+    },
+    {
+      "name": "Bilibili",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-bilibili.png"
+    },
+    {
+      "name": "国内媒体",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-bilibili-3.png"
+    },
+    {
+      "name": "国内分流",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-streaming-cn.png"
+    },
+    {
+      "name": "海外媒体",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-streaming.png"
+    },
+    {
+      "name": "国际媒体",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-foreignmedia.png"
+    },
+    {
+      "name": "广告过滤",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-advertising.png"
+    },
+    {
+      "name": "其他分流",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-world-map.png"
+    },
+    {
+      "name": "AI",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-ai.png"
+    },
+    {
+      "name": "Apple (icon2)",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-apple.png"
+    },
+    {
+      "name": "BiliBili (icon2)",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-bilibili-1.png"
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-cloudflare.png"
+    },
+    {
+      "name": "Discord",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-discord.png"
+    },
+    {
+      "name": "E-hentai",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-bookpedia.png"
+    },
+    {
+      "name": "Emby",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-emby.png"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-facebook.png"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-github.png"
+    },
+    {
+      "name": "Google (icon2)",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-google-search.png"
+    },
+    {
+      "name": "GoogleFCM",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-google.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-instagram.png"
+    },
+    {
+      "name": "Microsoft (icon2)",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-windows-11.png"
+    },
+    {
+      "name": "Netflix (icon2)",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-netflix-letter.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-spotify.png"
+    },
+    {
+      "name": "Steam",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-steam.png"
+    },
+    {
+      "name": "Telegram (icon2)",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-telegram-x.png"
+    },
+    {
+      "name": "TikTok (icon2)",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-tiktok-1.png"
+    },
+    {
+      "name": "Twitter (icon2)",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-x.png"
+    },
+    {
+      "name": "WebRTC",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-wifi.png"
+    },
+    {
+      "name": "YouTube (icon2)",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-youtube-letter.png"
+    },
+    {
+      "name": "国内直连名单",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-direct.png"
+    },
+    {
+      "name": "广告拦截",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-advertising.png"
+    },
+    {
+      "name": "抖音",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-tiktok.png"
+    },
+    {
+      "name": "智能",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-ulb.png"
+    },
+    {
+      "name": "海外代理名单",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-proxy.png"
+    },
+    {
+      "name": "漏网之鱼",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-final.png"
+    },
+    {
+      "name": "订阅更新",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-download.png"
+    },
+    {
+      "name": "DIRECT",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-direct.png"
+    },
+    {
+      "name": "REJECT",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-reject.png"
+    },
+    {
+      "name": "IEPL",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-iepl.png"
+    },
+    {
+      "name": "IPLC",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-iplc.png"
+    },
+    {
+      "name": "直连",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-direct.png"
+    },
+    {
+      "name": "拦截",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-reject.png"
+    },
+    {
+      "name": "手动选择",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-static.png"
+    },
+    {
+      "name": "故障转移",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-back.png"
+    },
+    {
+      "name": "X",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-x.png"
+    },
+    {
+      "name": "Copilot",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-copilot.png"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-apple-music.png"
+    },
+    {
+      "name": "Prime Video",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-prime-video.png"
+    },
+    {
+      "name": "HBO Max",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-hbo-max.png"
+    },
+    {
+      "name": "Twitch",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-twitch.png"
+    },
+    {
+      "name": "Epic Games",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-epic-games.png"
+    },
+    {
+      "name": "PlayStation",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-playstation.png"
+    },
+    {
+      "name": "Xbox",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-xbox.png"
+    },
+    {
+      "name": "微信",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-wechat.png"
+    },
+    {
+      "name": "QQ",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-qq.png"
+    },
+    {
+      "name": "淘宝",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-taobao.png"
+    },
+    {
+      "name": "网易云音乐",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-netease-music.png"
+    },
+    {
+      "name": "谷歌云端硬盘",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-google-drive.png"
+    },
+    {
+      "name": "OneDrive",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-onedrive.png"
+    },
+    {
+      "name": "Gmail",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-gmail.png"
+    },
+    {
+      "name": "iCloud",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-icloud.png"
+    },
+    {
+      "name": "App Store",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-app-store.png"
+    },
+    {
+      "name": "测速",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-speedtest.png"
+    },
+    {
+      "name": "PayPal",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-paypal.png"
+    },
+    {
+      "name": "中国大陆",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-cn.png"
+    },
+    {
+      "name": "澳门",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-mo.png"
+    },
+    {
+      "name": "英国",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-gb.png"
+    },
+    {
+      "name": "德国",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-de.png"
+    },
+    {
+      "name": "法国",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-fr.png"
+    },
+    {
+      "name": "荷兰",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-nl.png"
+    },
+    {
+      "name": "加拿大",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-ca.png"
+    },
+    {
+      "name": "澳大利亚",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-au.png"
+    },
+    {
+      "name": "俄罗斯",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-ru.png"
+    },
+    {
+      "name": "越南",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-vn.png"
+    },
+    {
+      "name": "泰国",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-th.png"
+    },
+    {
+      "name": "菲律宾",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-ph.png"
+    },
+    {
+      "name": "印度尼西亚",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-id.png"
+    },
+    {
+      "name": "阿根廷",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-ar.png"
+    },
+    {
+      "name": "巴西",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-br.png"
+    },
+    {
+      "name": "阿联酋",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-ae.png"
+    },
+    {
+      "name": "乌克兰",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-ua.png"
+    },
+    {
+      "name": "南非",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-za.png"
+    },
+    {
+      "name": "西班牙",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-es.png"
+    },
+    {
+      "name": "意大利",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-it.png"
+    },
+    {
+      "name": "瑞士",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-ch.png"
+    },
+    {
+      "name": "瑞典",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-se.png"
+    },
+    {
+      "name": "波兰",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-pl.png"
+    },
+    {
+      "name": "爱尔兰",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-ie.png"
+    },
+    {
+      "name": "新西兰",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-nz.png"
+    },
+    {
+      "name": "墨西哥",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-mx.png"
+    },
+    {
+      "name": "Patreon",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/brand-patreon.png"
+    },
+    {
+      "name": "Pixiv",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/brand-pixiv.png"
+    },
+    {
+      "name": "小红书",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/brand-xiaohongshu.png"
+    },
+    {
+      "name": "Gemini",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/brand-googlegemini.png"
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/brand-deepseek.png"
+    },
+    {
+      "name": "DNS 连接",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/policy-server.png"
+    },
+    {
+      "name": "Claude",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/policy-sparkles.png"
+    },
+    {
+      "name": "屏蔽隐私追踪",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/policy-shield-lock.png"
+    },
+    {
+      "name": "台湾·智能",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-tw.png"
+    },
+    {
+      "name": "日本·智能",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-jp.png"
+    },
+    {
+      "name": "狮城·智能",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-sg.png"
+    },
+    {
+      "name": "美国·智能",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-us.png"
+    },
+    {
+      "name": "香港·智能",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/flag-hk.png"
+    },
+    {
+      "name": "港澳台媒体",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-foreignmedia.png"
+    },
+    {
+      "name": "专线模式",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-rocket.png"
+    },
+    {
+      "name": "全局代理",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-global.png"
+    },
+    {
+      "name": "手动代理",
+      "url": "https://raw.githubusercontent.com/Fsy0521/tubiao-backup/main/icons/q-static.png"
+    }
+  ]
+}
